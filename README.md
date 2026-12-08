@@ -3,6 +3,8 @@ Phone case model with a esp32 for playing doom ofc
 
 # What is this?
 Its like a phone case where you can print something to hold it in, then make it screw into place. This allows you to put in different modules. Hence the name. Also this one specifically can play doom. 
+
+
 <img width="925" height="722" alt="image" src="https://github.com/user-attachments/assets/af96c5e0-88eb-45a4-b732-4ec213985e17" />
 
 
@@ -24,5 +26,7 @@ PCB:
 
 Now after that connect said connectors to your esp32 along with the 18650 to the battery pads and the 096in display
 Modular part should work well now, use M2 laptop screws
+
+
 <img width="592" height="492" alt="image" src="https://github.com/user-attachments/assets/619aad81-0b06-425a-bc77-e11a4b75bbf6" />
 
